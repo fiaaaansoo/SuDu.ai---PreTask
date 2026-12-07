@@ -1,0 +1,14 @@
+[
+    {
+        "topic": "langgraph",
+        "title": "LangGraph Persistence",
+        "content": "Checkpointers save graph state and support multi-turn conversations.",
+        "source": "https://docs.langchain.com/oss/python/langgraph/persistence"
+    },
+    {
+        "topic": "python",
+        "title": "Python Typing",
+        "content": "Python provides type annotations through the typing module.",
+        "source": "https://docs.python.org/3/library/typing.html"
+    }
+]
